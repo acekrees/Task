@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(16, 140, 212);
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+.content1{
+color: white;
+font-size: 120px;
+margin-left: 140px;
+margin-top: 150px;
+}
+img{
+    margin-top: 200px;
+    margin-right: 150px;
+    align-items: center;
+    margin-top: 300px;
+}
